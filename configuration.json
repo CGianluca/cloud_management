@@ -1,0 +1,13 @@
+{
+    "origin": "remote",
+    "files": {
+        "remote:Workspace/CAD": "~/Workspace/CAD",
+        "remote:Documenti": "~/Documents"
+    },
+    "options": {
+        "time": 1,
+        "filter": "(\\.tmp$)|(\\.~)|(goutputstream)|\\/[0-9]{4,}$|~$",
+        "log_file": "/home/gianni/.cache/cloud_management/log_file",
+        "test_connection": "https://drive.proton.me"
+    }
+}

@@ -1,0 +1,9 @@
+MESSAGE - ciao 
+MESSAGE - ciao1 ciao2 ciao3 
+ERROR - ciao1 ciao2 ciao3 
+MESSAGE - ciao 
+MESSAGE - ciao1 ciao2 ciao3 
+ERROR - ciao1 ciao2 ciao3 
+MESSAGE - ciao 
+MESSAGE - ciao1 ciao2 ciao3 
+ERROR - ciao1 ciao2 ciao3 
